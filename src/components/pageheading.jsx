@@ -48,7 +48,7 @@ export default function PageHeading({ adminMode, editMode, toggleEditMode, downl
                         </div>
 
                         <div className="actionbutton importfile">
-                            <input type='file' id='file' ref={inputFile} onChange={uploadImportFile} accept=".yaml" style={{ display: 'none' }} />
+                            <input type='file' id='file' ref={inputFile} onChange={uploadImportFile} accept=".yml" style={{ display: 'none' }} />
                             <button role="actionbutton" title="Import your bookmarks">
                                 <span className="material-symbols-outlined" onClick={selectedImportFile}>upload</span>
                             </button>
