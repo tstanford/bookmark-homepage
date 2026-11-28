@@ -1,5 +1,5 @@
 # Stage 1: Build the React app
-FROM node:trixie AS builder
+FROM node:latest AS builder
 
 # Set working directory
 WORKDIR /app
@@ -15,7 +15,7 @@ COPY . .
 RUN yarn build
 
 # Stage 2: Serve the app with a lightweight web server
-FROM nginx:stable-alpine3.24-perl
+FROM nginx:latest
 
 # Remove default nginx static assets
 RUN rm -rf /usr/share/nginx/html/*
