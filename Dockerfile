@@ -1,5 +1,5 @@
 # Stage 1: Build the React app
-FROM node:lts AS builder
+FROM node:trixie AS builder
 
 # Set working directory
 WORKDIR /app
@@ -7,6 +7,7 @@ WORKDIR /app
 # Install dependencies
 COPY package.json ./
 RUN npm install -g patch-package
+RUN npm install -g yarn
 RUN yarn install
 
 # Copy source files and build
@@ -14,7 +15,7 @@ COPY . .
 RUN yarn build
 
 # Stage 2: Serve the app with a lightweight web server
-FROM nginx:stable-alpine
+FROM nginx:stable-alpine3.24-perl
 
 # Remove default nginx static assets
 RUN rm -rf /usr/share/nginx/html/*
