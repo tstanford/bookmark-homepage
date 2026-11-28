@@ -85,7 +85,7 @@ pipeline {
                 script {
                     withEnv(["KUBECONFIG=${KUBECONFIG}"]) {
                         //sh 'curl https://get.helm.sh/helm-v3.19.0-linux-amd64.tar.gz | tar zxf - '
-                        sh "helm upgrade --install bookmark-homepage ./chart --namespace bookmark-homepage --create-namespace--set image.tag=${IMAGE_TAG}"
+                        sh "helm upgrade --install bookmark-homepage ./chart --namespace bookmark-homepage --create-namespace --set image.tag=${IMAGE_TAG}"
                     }
                 }
             }
