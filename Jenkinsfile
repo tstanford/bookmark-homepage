@@ -20,6 +20,7 @@ pipeline {
             agent {
                 dockerfile {
                     dir 'build_image'
+                    additionalBuildArgs '--no-cache --pull'
                 }
             }
 
