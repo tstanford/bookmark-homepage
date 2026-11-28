@@ -20,7 +20,7 @@ pipeline {
             agent {
                 dockerfile {
                     dir 'build_image'
-                    additionalBuildArgs '--no-cache --pull'
+                    additionalBuildArgs '--no-cache --pull'     // <-- Uncomment this line to force a rebuild of the Docker image
                 }
             }
 
