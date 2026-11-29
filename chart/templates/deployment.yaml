@@ -25,4 +25,6 @@ spec:
               value: {{ .Values.env.BMS_SEARCH_URL }}
             - name: BMS_VERSION
               value: {{ .Values.image.tag }}
+            - name: BMS_BUILDDATE
+              value: {{ now | date "2006-01-02 15:04:05" }}
                 
