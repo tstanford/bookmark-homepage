@@ -420,7 +420,7 @@ function BookmarksPage({loginStatus, setLoginStatus, logout}) {
             </Suspense>
 
             <Suspense>
-            <PageFooter version={APP_VERSION}/>
+            <PageFooter version={APP_VERSION} buildDate={BUILD_DATE} />
             </Suspense>
 
         </div>
