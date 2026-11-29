@@ -79,7 +79,7 @@ export default function App() {
                 <Suspense>
                     <Login onSubmit={login} isShaking={loginDialogState.shaking} />
                     <div className="loginscreen">
-                        <PageFooter version={APP_VERSION} buildDate={APP_BUILDDATE}></PageFooter>
+                        <PageFooter version={APP_VERSION} buildDate={APP_BUILDDATE} />
                     </div>
                 </Suspense>
             );
