@@ -12,6 +12,7 @@ function BookmarksPage({loginStatus, setLoginStatus, logout}) {
     const SERVICE_URL = window.env.BMS_SERVICE_URL;
     const SEARCH_URL = window.env.BMS_SEARCH_URL;
     const APP_VERSION = window.env.BMS_VERSION;
+    const BUILD_DATE = window.env.BMS_BUILDDATE;
 
     const [data, setData] = useState({
         isLoaded: false,

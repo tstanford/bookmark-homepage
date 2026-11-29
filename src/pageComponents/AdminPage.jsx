@@ -8,6 +8,7 @@ const EditUserDialog = React.lazy(() => import('../components/dialogs/EditUserDi
 export default function Admin({userController, logout, loginStatus, setLoginStatus}){
     const SERVICE_URL = window.env.BMS_SERVICE_URL;
     const APP_VERSION = window.env.BMS_VERSION;
+    const BUILD_DATE = window.env.BMS_BUILDDATE;
 
     const [data, setData] = useState({
         items: [],
@@ -178,7 +179,7 @@ export default function Admin({userController, logout, loginStatus, setLoginStat
             </Suspense>
 
             
-            <PageFooter version={APP_VERSION}></PageFooter>
+            <PageFooter version={APP_VERSION} buildDate={BUILD_DATE} />
         </>
     );
 }

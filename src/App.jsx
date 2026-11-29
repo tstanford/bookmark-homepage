@@ -7,7 +7,8 @@ const Login = React.lazy(() => import('./components/dialogs/Login'));
 const PageFooter = React.lazy(() => import('./components/pagefooter'));
 
 export default function App() {
-    const APP_VERSION = window.env.BMS_VERSION + " - "+window.env.BMS_BUILDDATE;
+    const APP_VERSION = window.env.BMS_VERSION;
+    const BUILD_DATE = window.env.BMS_BUILDDATE;
     var userController = new UserController();
 
     const [loginStatus, setLoginStatus] = useState({
@@ -78,7 +79,7 @@ export default function App() {
                 <Suspense>
                     <Login onSubmit={login} isShaking={loginDialogState.shaking} />
                     <div className="loginscreen">
-                        <PageFooter version={APP_VERSION} />
+                        <PageFooter version={APP_VERSION} buildDate={BUILD_DATE} />
                     </div>
                 </Suspense>
             );
